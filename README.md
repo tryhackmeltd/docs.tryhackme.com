@@ -59,7 +59,7 @@ TryHackMe Documentation
   
 ## 📚 Documentation  
   
-<p>The documentation can be accessed at <a aria-label="TryHackMe documentation" href="https://docs.tryhackme.com">https://docs.tryhackme.com</a>.</p>  
+<p>For current platform guidance and support articles, visit the [TryHackMe Customer Hub](https://help.tryhackme.com/). This repository contains the documentation source for the original documentation site.</p>  
   
 - [Cloning the repository for offline use](#-contributing)  
 - [File a bug report](https://github.com/tryhackmeltd/docs.tryhackme.com/issues/new)  
@@ -76,7 +76,7 @@ If you like the TryHackMe documentation and want to help make it better then che
 You can execute the commands below into your local terminal window.  
 ```  
 $ git clone https://github.com/tryhackmeltd/docs.tryhackme.com.git  
-$ cd ./docs.tryhackme.com-master  
+$ cd ./docs.tryhackme.com  
 $ yarn 
 ```  
   
